@@ -1,0 +1,49 @@
+.team-sidebar {
+  width: 220px;
+  height: calc(100vh - 60px);
+  background: #f5f6fa;
+  border-right: 1px solid #ddd;
+  padding: 10px;
+  overflow-y: auto;
+  box-sizing: border-box;
+  position: fixed;
+  left: 70px;
+  top: 60px;
+  z-index: 1045;
+}
+
+.team-sidebar h3 {
+  margin: 6px 0 15px;
+  font-weight: bold;
+}
+
+.team-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.team-member {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+
+.team-member:hover {
+  background: #eaeefc;
+}
+
+@media (max-width: 768px) {
+  .team-sidebar {
+    top: 108px;
+    left: 70px;
+    width: min(260px, calc(100vw - 70px));
+    transform: translateX(calc(-100% - 70px));
+    transition: transform 0.25s ease;
+    height: calc(100vh - 108px);
+  }
+
+  .team-sidebar.is-open {
+    transform: translateX(0);
+  }
+}

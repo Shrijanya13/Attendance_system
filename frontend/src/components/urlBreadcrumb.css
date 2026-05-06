@@ -1,0 +1,17 @@
+.url-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 15px;
+  color: white;
+  font-size: 14px;
+}
+
+.breadcrumb-text {
+  font-weight: 500;
+}
+
+.breadcrumb-url {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 12px;
+}

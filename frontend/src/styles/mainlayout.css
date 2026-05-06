@@ -1,0 +1,71 @@
+.app-shell {
+  min-height: 100vh;
+  background: #f6f8fc;
+}
+
+.app-shell-body {
+  display: flex;
+  padding-top: 60px;
+}
+
+.app-shell-overlay {
+  display: none;
+}
+
+.content {
+  width: 100%;
+  min-width: 0;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.app-shell-admin .content {
+  margin-left: 290px;
+}
+
+.welcome-banner {
+  margin-bottom: 14px;
+  background: #ecfdf3;
+  border: 1px solid #b9e7ce;
+  color: #027a48;
+  padding: 12px 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1.35;
+}
+
+@media (max-width: 1024px) {
+  .content {
+    padding: 18px 16px;
+  }
+
+  .app-shell-admin .content {
+    margin-left: 70px;
+  }
+}
+
+@media (max-width: 768px) {
+  .app-shell-body {
+    padding-top: 108px;
+  }
+
+  .content,
+  .app-shell-admin .content {
+    margin-left: 0;
+    padding: 16px 12px 24px;
+  }
+
+  .welcome-banner {
+    font-size: 15px;
+    padding: 10px 12px;
+  }
+
+  .app-shell-overlay.visible {
+    display: block;
+    position: fixed;
+    inset: 108px 0 0 0;
+    background: rgba(15, 23, 42, 0.38);
+    z-index: 1090;
+  }
+}
